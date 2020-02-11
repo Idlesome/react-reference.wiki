@@ -59,9 +59,9 @@ $ sudo ls -all /var/www/cert/example.com/
 total 28
 drwx------ 2 root root 4096 Jul 19 09:32 .
 drwx------ 3 root root 4096 May  8 16:16 ..
--rw------- 1 root root 2374 May  8 16:40 2c01ee3cf20e6faa.crt
+-rw------- 1 root root 2374 May  8 16:40 certificate.crt
 -rw------- 1 root root 1167 May  8 16:33 certificateSigningRequest.csr
--rw------- 1 root root 4795 May  8 16:40 gd_bundle-g2-g1.crt
+-rw------- 1 root root 4795 May  8 16:40 chain.crt
 -rw------- 1 root root 1704 May  8 16:33 privateKey.key
 ```
 To get these permissions, run:
