@@ -1,4 +1,4 @@
-![git_strategy](uploads/164d8c67a12fff3a7dab39bc52b3cdb6/git_strategy.png)
+
 
 Create a branch that you would like to release to branch "live" (or master). In this example we have created a "feature" branch from staging and named it 0.12.0 which refers to the release version.
 
