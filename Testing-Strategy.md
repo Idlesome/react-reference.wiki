@@ -1,6 +1,6 @@
 # Strategy
 
-The value to you in testing is confidence. When writing a test, you should be able to ask yourself "what confidence am I gaining from this?" and have a reasonable answer.
+The value to you in testing is confidence. When writing a test, you should be able to ask yourself "what confidence/stability am I gaining from this?" and have a reasonable answer.
 
 ## Unit tests:
 
