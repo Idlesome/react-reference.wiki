@@ -17,3 +17,10 @@ X Provide lower levels of confidence as they are disconnected from the applicati
 X Take much more time to build and maintain and are harder to debug
 
 Excellent reference for testing strategy: https://kentcdodds.com/blog/unit-vs-integration-vs-e2e-tests
+
+## Reference
+
+### Debug/select the second occurrence of a class
+```
+screen.debug(container.querySelectorAll(".filter-button")[1]);
+```
