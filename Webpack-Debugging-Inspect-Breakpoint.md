@@ -1,1 +1,1 @@
-node --inspect-brk node_modules/.bin/webpack --config node_modules/laravel-mix/setup/webpack.config.js
+```node --inspect-brk node_modules/.bin/webpack --config node_modules/laravel-mix/setup/webpack.config.js```
